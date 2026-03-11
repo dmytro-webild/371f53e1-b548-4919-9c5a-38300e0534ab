@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
-import HeroBillboardScroll from "@/components/sections/hero/HeroBillboardScroll";
+import HeroBillboardRotatedCarousel from "@/components/sections/hero/HeroBillboardRotatedCarousel";
 import TestimonialAboutCard from "@/components/sections/about/TestimonialAboutCard";
 import FeatureCardNineteen from "@/components/sections/feature/FeatureCardNineteen";
 import ProductCardFour from "@/components/sections/product/ProductCardFour";
@@ -83,7 +83,7 @@ export default function HomePage() {
       </div>
 
       <div id="hero" data-section="hero">
-        <HeroBillboardScroll
+        <HeroBillboardRotatedCarousel
           title="Safe, Reliable Medical Transportation You Can Trust"
           description="Wheelchair accessible transportation for hospital visits, dialysis appointments, and senior care. Trust our trained professionals to get you there safely and on time."
           tag="Premium Healthcare Solutions"
