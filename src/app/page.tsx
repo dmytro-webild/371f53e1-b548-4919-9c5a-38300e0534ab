@@ -107,7 +107,7 @@ export default function HomePage() {
           icon={Heart}
           mediaAnimation="slide-up"
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/cute-middle-age-couple-having-date-adventure-park_23-2149016086.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/cute-middle-age-couple-having-date-adventure-park_23-2149016086.jpg?_wi=1"
           imageAlt="Professional NEMT transportation team with patients"
         />
       </div>
@@ -121,7 +121,7 @@ export default function HomePage() {
               title: "Wheelchair Transportation",
               subtitle: "Fully accessible wheelchair vans",
               description: "Our fleet includes fully wheelchair-accessible vans with hydraulic lifts and secure tie-down systems. Our drivers are trained in proper wheelchair handling to ensure your safety and comfort throughout your journey.",
-              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=1",
               imageAlt: "Wheelchair accessible van with hydraulic lift",
             },
             {
@@ -130,7 +130,7 @@ export default function HomePage() {
               title: "Dialysis Transportation",
               subtitle: "Regular appointment scheduling",
               description: "We understand the critical nature of dialysis appointments. Our reliable scheduling ensures you never miss a treatment. We coordinate with dialysis centers for seamless pickup and dropoff timing.",
-              imageSrc: "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=1",
               imageAlt: "Dialysis center medical treatment facility",
             },
             {
@@ -139,7 +139,7 @@ export default function HomePage() {
               title: "Hospital Discharge Transportation",
               subtitle: "Safe post-care transport",
               description: "Transition safely from hospital to home with our specialized discharge transportation service. Our drivers are trained to assist patients during recovery and ensure comfortable, secure transport.",
-              imageSrc: "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=1",
               imageAlt: "Hospital discharge patient leaving medical center",
             },
             {
@@ -179,7 +179,7 @@ export default function HomePage() {
               title: "Request Your Ride",
               subtitle: "Quick and easy booking",
               description: "Contact us via phone, website, or mobile app to request a ride. Provide your pickup and dropoff locations, appointment date and time, and any special mobility needs.",
-              imageSrc: "http://img.b2bpic.net/free-vector/medical-booking-app-interface_23-2148559009.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/medical-booking-app-interface_23-2148559009.jpg?_wi=1",
               imageAlt: "Mobile phone booking app interface",
             },
             {
@@ -188,7 +188,7 @@ export default function HomePage() {
               title: "Confirm Your Appointment",
               subtitle: "Real-time confirmation",
               description: "We confirm your reservation immediately and provide you with driver details, vehicle information, and estimated pickup time. You'll receive a courtesy call 30 minutes before arrival.",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-leaning-table-with-smartphone_1262-1149.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-leaning-table-with-smartphone_1262-1149.jpg?_wi=1",
               imageAlt: "Confirmation message notification checkmark",
             },
             {
@@ -197,7 +197,7 @@ export default function HomePage() {
               title: "Safe, Comfortable Transport",
               subtitle: "Professional door-to-door service",
               description: "Our trained driver arrives on time and provides professional, compassionate transportation. We ensure your comfort and safety throughout your entire journey to your destination.",
-              imageSrc: "http://img.b2bpic.net/free-photo/long-distance-relationship-couple-meeting-after-long-time_23-2149315860.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/long-distance-relationship-couple-meeting-after-long-time_23-2149315860.jpg?_wi=1",
               imageAlt: "Professional driver medical transport vehicle",
             },
           ]}
@@ -218,7 +218,7 @@ export default function HomePage() {
               name: "Wheelchair Accessible Van",
               price: "Specialized Transport",
               variant: "Hydraulic Lift • Secure Tie-Downs • 2 Positions",
-              imageSrc: "http://img.b2bpic.net/free-photo/he-s-starting-business-travel_329181-15193.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/he-s-starting-business-travel_329181-15193.jpg?_wi=1",
               imageAlt: "Wheelchair accessible van modern white",
             },
             {
@@ -226,7 +226,7 @@ export default function HomePage() {
               name: "Medical Transport Vehicle",
               price: "Standard Service",
               variant: "Comfortable Seating • Climate Control • Smooth Ride",
-              imageSrc: "http://img.b2bpic.net/free-photo/closeup-bright-car-door-concept-modern-car_181624-30983.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/closeup-bright-car-door-concept-modern-car_181624-30983.jpg?_wi=1",
               imageAlt: "Medical transport vehicle professional clean",
             },
             {
@@ -234,7 +234,7 @@ export default function HomePage() {
               name: "Stretcher Transport Van",
               price: "Advanced Care",
               variant: "Hospital-Grade Equipment • Professional Monitoring • Secure Fasteners",
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-public-transportation_23-2148627009.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-public-transportation_23-2148627009.jpg?_wi=1",
               imageAlt: "Stretcher transport medical equipment van",
             },
           ]}
@@ -310,7 +310,7 @@ export default function HomePage() {
               role: "Patient",
               company: "Regular Dialysis Service",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/woman-good-mood-looks-into-camera-with-smile-pink-background_197531-18060.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/woman-good-mood-looks-into-camera-with-smile-pink-background_197531-18060.jpg?_wi=1",
               imageAlt: "Happy elderly woman portrait smiling",
             },
             {
@@ -319,7 +319,7 @@ export default function HomePage() {
               role: "Hospital Administrator",
               company: "City Medical Center",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/mature-healthcare-worker-talking-her-patient-medical-appointment-clinic_637285-8987.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mature-healthcare-worker-talking-her-patient-medical-appointment-clinic_637285-8987.jpg?_wi=1",
               imageAlt: "Professional man hospital administrator",
             },
             {
@@ -328,7 +328,7 @@ export default function HomePage() {
               role: "Caregiver",
               company: "Senior Care Family",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-dentistry-assistant-looking-camera-standing-stomatology-clinic-caucasian-woman-with-nurse-occupation-working-dental-office-wearing-medical-uniform-teethcare_482257-28172.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-dentistry-assistant-looking-camera-standing-stomatology-clinic-caucasian-woman-with-nurse-occupation-working-dental-office-wearing-medical-uniform-teethcare_482257-28172.jpg?_wi=1",
               imageAlt: "Compassionate female caregiver portrait",
             },
             {
@@ -425,7 +425,7 @@ export default function HomePage() {
           useInvertedBackground={false}
           mediaAnimation="slide-up"
           mediaPosition="right"
-          imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg?_wi=1"
           inputs={[
             {
               name: "fullName",
