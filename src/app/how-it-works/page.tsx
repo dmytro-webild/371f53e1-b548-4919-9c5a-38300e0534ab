@@ -83,7 +83,7 @@ export default function HowItWorksPage() {
               description:
                 "Contact us via phone, website, or mobile app to request a ride. Provide your pickup and dropoff locations, appointment date and time, and any special mobility needs.",
               imageSrc:
-                "http://img.b2bpic.net/free-vector/medical-booking-app-interface_23-2148559009.jpg",
+                "http://img.b2bpic.net/free-vector/medical-booking-app-interface_23-2148559009.jpg?_wi=2",
               imageAlt: "mobile phone booking app interface",
             },
             {
@@ -94,7 +94,7 @@ export default function HowItWorksPage() {
               description:
                 "We confirm your reservation immediately and provide you with driver details, vehicle information, and estimated pickup time. You'll receive a courtesy call 30 minutes before arrival.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/smiling-woman-leaning-table-with-smartphone_1262-1149.jpg",
+                "http://img.b2bpic.net/free-photo/smiling-woman-leaning-table-with-smartphone_1262-1149.jpg?_wi=2",
               imageAlt: "confirmation message notification checkmark",
             },
             {
@@ -105,7 +105,7 @@ export default function HowItWorksPage() {
               description:
                 "Our trained driver arrives on time and provides professional, compassionate transportation. We ensure your comfort and safety throughout your entire journey to your destination.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/long-distance-relationship-couple-meeting-after-long-time_23-2149315860.jpg",
+                "http://img.b2bpic.net/free-photo/long-distance-relationship-couple-meeting-after-long-time_23-2149315860.jpg?_wi=2",
               imageAlt: "professional driver medical transport vehicle",
             },
           ]}
