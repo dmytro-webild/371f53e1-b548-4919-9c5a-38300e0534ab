@@ -63,7 +63,8 @@ export default function ServicesPage() {
           brandName="NEMT Transportation"
           navItems={navItems}
           button={{
-            text: "Book a Ride",            href: "/book"}}
+            text: "Book a Ride",            href: "/book"
+          }}
           animateOnLoad={true}
         />
       </div>
@@ -75,7 +76,7 @@ export default function ServicesPage() {
           tag="Services"
           tagAnimation="slide-up"
           background={{ variant: "canvas-reveal" }}
-          galleryItems={[
+          items={[
             {
               src: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=2",              alt: "Wheelchair accessible van with hydraulic lift",              title: "Wheelchair Transportation",              description: "Fully accessible wheelchair vans"
             },
@@ -103,15 +104,18 @@ export default function ServicesPage() {
             {
               id: "1",              name: "Margaret Johnson",              role: "Patient",              company: "Regular Dialysis Service",              rating: 5,
               imageSrc:
-                "http://img.b2bpic.net/free-photo/woman-good-mood-looks-into-camera-with-smile-pink-background_197531-18060.jpg?_wi=2",              imageAlt: "Happy elderly woman portrait smiling"},
+                "http://img.b2bpic.net/free-photo/woman-good-mood-looks-into-camera-with-smile-pink-background_197531-18060.jpg?_wi=2",              imageAlt: "Happy elderly woman portrait smiling"
+            },
             {
               id: "2",              name: "David Chen",              role: "Hospital Administrator",              company: "City Medical Center",              rating: 5,
               imageSrc:
-                "http://img.b2bpic.net/free-photo/mature-healthcare-worker-talking-her-patient-medical-appointment-clinic_637285-8987.jpg?_wi=2",              imageAlt: "Professional man hospital administrator"},
+                "http://img.b2bpic.net/free-photo/mature-healthcare-worker-talking-her-patient-medical-appointment-clinic_637285-8987.jpg?_wi=2",              imageAlt: "Professional man hospital administrator"
+            },
             {
               id: "3",              name: "Patricia Williams",              role: "Caregiver",              company: "Senior Care Family",              rating: 5,
               imageSrc:
-                "http://img.b2bpic.net/free-photo/portrait-dentistry-assistant-looking-camera-standing-stomatology-clinic-caucasian-woman-with-nurse-occupation-working-dental-office-wearing-medical-uniform-teethcare_482257-28172.jpg?_wi=2",              imageAlt: "Compassionate female caregiver portrait"},
+                "http://img.b2bpic.net/free-photo/portrait-dentistry-assistant-looking-camera-standing-stomatology-clinic-caucasian-woman-with-nurse-occupation-working-dental-office-wearing-medical-uniform-teethcare_482257-28172.jpg?_wi=2",              imageAlt: "Compassionate female caregiver portrait"
+            },
           ]}
           title="Service Testimonials"
           description="Hear from patients who have experienced our specialized medical transportation services firsthand."
@@ -134,13 +138,17 @@ export default function ServicesPage() {
           imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg?_wi=2"
           inputs={[
             {
-              name: "fullName",              type: "text",              placeholder: "Full Name"},
+              name: "fullName",              type: "text",              placeholder: "Full Name"
+            },
             {
-              name: "serviceType",              type: "text",              placeholder: "Type of Service Needed"},
+              name: "serviceType",              type: "text",              placeholder: "Type of Service Needed"
+            },
             {
-              name: "appointmentDate",              type: "text",              placeholder: "Preferred Date"},
+              name: "appointmentDate",              type: "text",              placeholder: "Preferred Date"
+            },
             {
-              name: "phone",              type: "tel",              placeholder: "Phone Number"},
+              name: "phone",              type: "tel",              placeholder: "Phone Number"
+            },
           ]}
           textarea={{
             name: "specialRequests",            placeholder:
