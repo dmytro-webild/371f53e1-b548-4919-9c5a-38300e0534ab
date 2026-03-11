@@ -84,7 +84,7 @@ export default function HomePage() {
 
       <div id="hero" data-section="hero">
         <HeroBillboardScroll
-          title="Safe & Reliable Non-Emergency Medical Transportation"
+          title="Safe, Reliable Medical Transportation You Can Trust"
           description="Wheelchair accessible transportation for hospital visits, dialysis appointments, and senior care. Trust our trained professionals to get you there safely and on time."
           tag="Premium Healthcare Solutions"
           tagIcon={Heart}
