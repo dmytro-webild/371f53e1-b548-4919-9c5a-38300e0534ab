@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
-import FeatureCardNineteen from "@/components/sections/feature/FeatureCardNineteen";
+import HeroBillboardGallery from "@/components/sections/hero/HeroBillboardGallery";
 import TestimonialCardOne from "@/components/sections/testimonial/TestimonialCardOne";
 import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 import FooterBaseReveal from "@/components/sections/footer/FooterBaseReveal";
@@ -68,31 +68,32 @@ export default function ServicesPage() {
         />
       </div>
 
-      <div id="services-detailed" data-section="services-detailed">
-        <FeatureCardNineteen
-          features={[
-            {
-              id: 1,
-              tag: "Mobility Support",              title: "Wheelchair Transportation",              subtitle: "Fully accessible wheelchair vans with premium features",              description:
-                "Our comprehensive wheelchair transportation service includes fully wheelchair-accessible vans equipped with hydraulic lifts, secure tie-down systems, and climate control. Every vehicle is regularly maintained and inspected to the highest standards. Our drivers receive specialized training in proper wheelchair handling, patient positioning, and emergency procedures. We prioritize your safety and comfort on every journey, whether it's a short trip to your local clinic or a longer medical appointment.",              imageSrc:
-                "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=2",              imageAlt: "Wheelchair accessible van with hydraulic lift"},
-            {
-              id: 2,
-              tag: "Specialized Care",              title: "Dialysis Transportation",              subtitle: "Reliable, consistent scheduling for critical appointments",              description:
-                "We understand that dialysis appointments are non-negotiable and essential to your health. Our dialysis transportation service offers predictable, reliable scheduling with minimal wait times. We coordinate directly with dialysis centers to ensure seamless pickup and dropoff timing. Our drivers understand the unique needs of dialysis patients, including fatigue management and comfortable positioning. We offer flexible recurring schedules for your regular appointments, and our fleet is equipped with comfortable seating and climate control for your comfort during transport.",              imageSrc:
-                "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=2",              imageAlt: "Dialysis center medical treatment facility"},
-            {
-              id: 3,
-              tag: "Hospital Care",              title: "Hospital Discharge Transportation",              subtitle: "Safe, comfortable transition from hospital to home recovery",              description:
-                "Hospital discharge can be challenging, and we're here to make your transition smooth and safe. Our specialized discharge transportation service is designed for patients who need assistance during recovery. Our drivers are trained in patient care, can assist with mobility challenges, and understand post-operative needs. We ensure comfortable positioning for your condition, provide gentle handling, and maintain a calm, quiet environment during transport. We work directly with hospital discharge planners to coordinate timing and special requirements for your safe journey home.",              imageSrc:
-                "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=2",              imageAlt: "Hospital discharge patient leaving medical center"},
-          ]}
+      <div id="hero" data-section="hero">
+        <HeroBillboardGallery
           title="Comprehensive Medical Transportation Services"
           description="Explore our full range of specialized medical transportation solutions designed to meet every aspect of your healthcare journey. Each service is tailored to provide maximum safety, comfort, and reliability."
           tag="Services"
           tagAnimation="slide-up"
-          textboxLayout="default"
+          background={{ variant: "canvas-reveal" }}
+          images={[
+            {
+              src: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=2",              alt: "Wheelchair accessible van with hydraulic lift",              title: "Wheelchair Transportation",              description: "Fully accessible wheelchair vans"
+            },
+            {
+              src: "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=2",              alt: "Dialysis center medical treatment facility",              title: "Dialysis Transportation",              description: "Reliable scheduling for critical appointments"
+            },
+            {
+              src: "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=2",              alt: "Hospital discharge patient leaving medical center",              title: "Hospital Discharge",              description: "Safe transition from hospital to home"
+            },
+          ]}
+          buttons={[
+            { text: "Book a Ride", href: "tel:+1-800-NEMT-911" },
+            { text: "Learn More", href: "#contact" },
+          ]}
+          buttonAnimation="slide-up"
+          animationType="slide-up"
           useInvertedBackground={false}
+          ariaLabel="Services gallery section"
         />
       </div>
 
