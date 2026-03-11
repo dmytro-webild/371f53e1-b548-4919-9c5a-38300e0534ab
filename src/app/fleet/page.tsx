@@ -80,7 +80,7 @@ export default function FleetPage() {
               price: "Specialized Transport",
               variant: "Hydraulic Lift • Secure Tie-Downs • 2 Positions",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/he-s-starting-business-travel_329181-15193.jpg",
+                "http://img.b2bpic.net/free-photo/he-s-starting-business-travel_329181-15193.jpg?_wi=2",
               imageAlt: "wheelchair accessible van modern white",
             },
             {
@@ -89,7 +89,7 @@ export default function FleetPage() {
               price: "Standard Service",
               variant: "Comfortable Seating • Climate Control • Smooth Ride",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/closeup-bright-car-door-concept-modern-car_181624-30983.jpg",
+                "http://img.b2bpic.net/free-photo/closeup-bright-car-door-concept-modern-car_181624-30983.jpg?_wi=2",
               imageAlt: "medical transport vehicle professional clean",
             },
             {
@@ -98,7 +98,7 @@ export default function FleetPage() {
               price: "Advanced Care",
               variant: "Hospital-Grade Equipment • Professional Monitoring • Secure Fasteners",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/front-view-woman-public-transportation_23-2148627009.jpg",
+                "http://img.b2bpic.net/free-photo/front-view-woman-public-transportation_23-2148627009.jpg?_wi=2",
               imageAlt: "stretcher transport medical equipment van",
             },
           ]}
