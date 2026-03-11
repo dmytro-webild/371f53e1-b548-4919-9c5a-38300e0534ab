@@ -80,8 +80,6 @@ export default function ServicesPage() {
           ]}
           buttonAnimation="slide-up"
           background={{ variant: "canvas-reveal" }}
-          imageSrc="http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=2"
-          imageAlt="Professional medical transportation services"
         />
       </div>
 
