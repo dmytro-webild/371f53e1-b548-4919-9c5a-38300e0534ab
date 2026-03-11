@@ -5,6 +5,7 @@ import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloating
 import HeroBillboardRotatedCarousel from "@/components/sections/hero/HeroBillboardRotatedCarousel";
 import TestimonialAboutCard from "@/components/sections/about/TestimonialAboutCard";
 import FeatureCardNineteen from "@/components/sections/feature/FeatureCardNineteen";
+import FeatureCardNine from "@/components/sections/feature/FeatureCardNine";
 import ProductCardFour from "@/components/sections/product/ProductCardFour";
 import MetricCardSeven from "@/components/sections/metrics/MetricCardSeven";
 import TestimonialCardOne from "@/components/sections/testimonial/TestimonialCardOne";
@@ -122,29 +123,33 @@ export default function HomePage() {
       </div>
 
       <div id="services" data-section="services">
-        <FeatureCardNineteen
-          features={[
+        <FeatureCardNine
+          services={[
             {
               id: 1,
-              tag: "Mobility Support",              title: "Wheelchair Transportation",              subtitle: "Fully accessible wheelchair vans",              description: "Our fleet includes fully wheelchair-accessible vans with hydraulic lifts and secure tie-down systems. Our drivers are trained in proper wheelchair handling to ensure your safety and comfort throughout your journey.",              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=1",              imageAlt: "Wheelchair accessible van with hydraulic lift"},
+              icon: Users,
+              title: "Wheelchair Transportation",              description: "Fully accessible wheelchair vans with hydraulic lifts and secure tie-down systems. Our drivers are trained in proper wheelchair handling to ensure your safety and comfort throughout your journey.",              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=1",              imageAlt: "Wheelchair accessible van with hydraulic lift"},
             {
               id: 2,
-              tag: "Specialized Care",              title: "Dialysis Transportation",              subtitle: "Regular appointment scheduling",              description: "We understand the critical nature of dialysis appointments. Our reliable scheduling ensures you never miss a treatment. We coordinate with dialysis centers for seamless pickup and dropoff timing.",              imageSrc: "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=1",              imageAlt: "Dialysis center medical treatment facility"},
+              icon: Clock,
+              title: "Dialysis Transportation",              description: "We understand the critical nature of dialysis appointments. Our reliable scheduling ensures you never miss a treatment. We coordinate with dialysis centers for seamless pickup and dropoff timing.",              imageSrc: "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=1",              imageAlt: "Dialysis center medical treatment facility"},
             {
               id: 3,
-              tag: "Hospital Care",              title: "Hospital Discharge Transportation",              subtitle: "Safe post-care transport",              description: "Transition safely from hospital to home with our specialized discharge transportation service. Our drivers are trained to assist patients during recovery and ensure comfortable, secure transport.",              imageSrc: "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=1",              imageAlt: "Hospital discharge patient leaving medical center"},
+              icon: Heart,
+              title: "Hospital Discharge Transportation",              description: "Transition safely from hospital to home with our specialized discharge transportation service. Our drivers are trained to assist patients during recovery and ensure comfortable, secure transport.",              imageSrc: "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=1",              imageAlt: "Hospital discharge patient leaving medical center"},
             {
               id: 4,
-              tag: "Senior Care",              title: "Senior Transportation",              subtitle: "Compassionate elderly care",              description: "Dedicated transportation for seniors with patient, experienced drivers. We offer door-to-door service with assistance for mobility challenges and respectful, personalized care.",              imageSrc: "http://img.b2bpic.net/free-photo/front-view-elderly-smiling-driver-black-jacket-holding-ticket-crop-female-passenger_7502-10656.jpg?_wi=2",              imageAlt: "Compassionate caregiver assisting elderly person"},
+              icon: MapPin,
+              title: "Senior Transportation",              description: "Dedicated transportation for seniors with patient, experienced drivers. We offer door-to-door service with assistance for mobility challenges and respectful, personalized care.",              imageSrc: "http://img.b2bpic.net/free-photo/front-view-elderly-smiling-driver-black-jacket-holding-ticket-crop-female-passenger_7502-10656.jpg?_wi=2",              imageAlt: "Compassionate caregiver assisting elderly person"},
             {
               id: 5,
-              tag: "Extended Journeys",              title: "Long Distance Medical Trips",              subtitle: "Regional and interstate coverage",              description: "Travel confidently for distant medical appointments, treatments, or procedures. Our professional drivers provide comfortable, safe long-distance transportation with rest stops when needed.",              imageSrc: "http://img.b2bpic.net/free-photo/young-adults-travelling-winter-time_23-2149211192.jpg",              imageAlt: "Long distance medical transport professional"},
+              icon: Phone,
+              title: "Long Distance Medical Trips",              description: "Travel confidently for distant medical appointments, treatments, or procedures. Our professional drivers provide comfortable, safe long-distance transportation with rest stops when needed.",              imageSrc: "http://img.b2bpic.net/free-photo/young-adults-travelling-winter-time_23-2149211192.jpg",              imageAlt: "Long distance medical transport professional"},
           ]}
           title="Comprehensive Medical Transportation Services"
           description="We provide specialized transportation solutions tailored to your healthcare needs with compassionate, trained staff."
           tag="Services"
           tagAnimation="slide-up"
-          textboxLayout="split"
           useInvertedBackground={false}
         />
       </div>
@@ -255,23 +260,17 @@ export default function HomePage() {
         <FaqSplitText
           faqs={[
             {
-              id: "1",              title: "How do I book a ride?",              content:
-                "You can book a ride by calling our service line at 1-800-NEMT-911, visiting our website, or using our mobile app. Simply provide your pickup location, dropoff location, and preferred appointment time. We'll confirm your reservation immediately."},
+              id: "1",              title: "How do I book a ride?",              content: "You can book a ride by calling our service line at 1-800-NEMT-911, visiting our website, or using our mobile app. Simply provide your pickup location, dropoff location, and preferred appointment time. We'll confirm your reservation immediately."},
             {
-              id: "2",              title: "Are your drivers trained in medical care?",              content:
-                "Yes, all our drivers are professionally trained and background-checked. They receive specialized training in patient assistance, wheelchair handling, and compassionate care. Many have healthcare backgrounds or certifications."},
+              id: "2",              title: "Are your drivers trained in medical care?",              content: "Yes, all our drivers are professionally trained and background-checked. They receive specialized training in patient assistance, wheelchair handling, and compassionate care. Many have healthcare backgrounds or certifications."},
             {
-              id: "3",              title: "Do you accept insurance?",              content:
-                "We work with most insurance plans and Medicaid/Medicare. We handle insurance billing directly, so you don't have to worry about paperwork. Contact us for details about your specific insurance coverage and co-pay information."},
+              id: "3",              title: "Do you accept insurance?",              content: "We work with most insurance plans and Medicaid/Medicare. We handle insurance billing directly, so you don't have to worry about paperwork. Contact us for details about your specific insurance coverage and co-pay information."},
             {
-              id: "4",              title: "What areas do you serve?",              content:
-                "We provide transportation services throughout the region and surrounding counties. We also offer long-distance medical transport for appointments outside our primary service area. Call us at 1-800-NEMT-911 to confirm coverage for your location."},
+              id: "4",              title: "What areas do you serve?",              content: "We provide transportation services throughout the region and surrounding counties. We also offer long-distance medical transport for appointments outside our primary service area. Call us at 1-800-NEMT-911 to confirm coverage for your location."},
             {
-              id: "5",              title: "What if I need to cancel or reschedule?",              content:
-                "You can cancel or reschedule your appointment up to 24 hours in advance with no penalty. For emergency cancellations, please call us as soon as possible at 1-800-NEMT-911 to adjust your reservation."},
+              id: "5",              title: "What if I need to cancel or reschedule?",              content: "You can cancel or reschedule your appointment up to 24 hours in advance with no penalty. For emergency cancellations, please call us as soon as possible at 1-800-NEMT-911 to adjust your reservation."},
             {
-              id: "6",              title: "Are your vehicles wheelchair accessible?",              content:
-                "Yes, all our vehicles are equipped with wheelchair lifts or ramps and secure tie-down systems. We also offer stretcher transport for patients with limited mobility. Our trained drivers ensure safe, secure transport for all passengers."},
+              id: "6",              title: "Are your vehicles wheelchair accessible?",              content: "Yes, all our vehicles are equipped with wheelchair lifts or ramps and secure tie-down systems. We also offer stretcher transport for patients with limited mobility. Our trained drivers ensure safe, secure transport for all passengers."},
           ]}
           sideTitle="Frequently Asked Questions"
           sideDescription="Find answers to common questions about our services, pricing, and booking process. Call us anytime at 1-800-NEMT-911."
@@ -300,8 +299,7 @@ export default function HomePage() {
               name: "serviceType",              type: "text",              placeholder: "Type of Service Needed"},
           ]}
           textarea={{
-            name: "message",            placeholder:
-              "Please share details about your transportation needs or questions",            rows: 5,
+            name: "message",            placeholder: "Please share details about your transportation needs or questions",            rows: 5,
           }}
           buttonText="Send Message"
         />
