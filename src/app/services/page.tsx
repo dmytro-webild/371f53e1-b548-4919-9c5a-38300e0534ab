@@ -84,7 +84,7 @@ export default function ServicesPage() {
               description:
                 "Our comprehensive wheelchair transportation service includes fully wheelchair-accessible vans equipped with hydraulic lifts, secure tie-down systems, and climate control. Every vehicle is regularly maintained and inspected to the highest standards. Our drivers receive specialized training in proper wheelchair handling, patient positioning, and emergency procedures. We prioritize your safety and comfort on every journey, whether it's a short trip to your local clinic or a longer medical appointment.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg",
+                "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=2",
               imageAlt: "Wheelchair accessible van with hydraulic lift",
             },
             {
@@ -95,7 +95,7 @@ export default function ServicesPage() {
               description:
                 "We understand that dialysis appointments are non-negotiable and essential to your health. Our dialysis transportation service offers predictable, reliable scheduling with minimal wait times. We coordinate directly with dialysis centers to ensure seamless pickup and dropoff timing. Our drivers understand the unique needs of dialysis patients, including fatigue management and comfortable positioning. We offer flexible recurring schedules for your regular appointments, and our fleet is equipped with comfortable seating and climate control for your comfort during transport.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg",
+                "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=2",
               imageAlt: "Dialysis center medical treatment facility",
             },
             {
@@ -106,7 +106,7 @@ export default function ServicesPage() {
               description:
                 "Hospital discharge can be challenging, and we're here to make your transition smooth and safe. Our specialized discharge transportation service is designed for patients who need assistance during recovery. Our drivers are trained in patient care, can assist with mobility challenges, and understand post-operative needs. We ensure comfortable positioning for your condition, provide gentle handling, and maintain a calm, quiet environment during transport. We work directly with hospital discharge planners to coordinate timing and special requirements for your safe journey home.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg",
+                "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=2",
               imageAlt: "Hospital discharge patient leaving medical center",
             },
           ]}
@@ -129,7 +129,7 @@ export default function ServicesPage() {
               company: "Regular Dialysis Service",
               rating: 5,
               imageSrc:
-                "http://img.b2bpic.net/free-photo/woman-good-mood-looks-into-camera-with-smile-pink-background_197531-18060.jpg",
+                "http://img.b2bpic.net/free-photo/woman-good-mood-looks-into-camera-with-smile-pink-background_197531-18060.jpg?_wi=2",
               imageAlt: "Happy elderly woman portrait smiling",
             },
             {
@@ -139,7 +139,7 @@ export default function ServicesPage() {
               company: "City Medical Center",
               rating: 5,
               imageSrc:
-                "http://img.b2bpic.net/free-photo/mature-healthcare-worker-talking-her-patient-medical-appointment-clinic_637285-8987.jpg",
+                "http://img.b2bpic.net/free-photo/mature-healthcare-worker-talking-her-patient-medical-appointment-clinic_637285-8987.jpg?_wi=2",
               imageAlt: "Professional man hospital administrator",
             },
             {
@@ -149,7 +149,7 @@ export default function ServicesPage() {
               company: "Senior Care Family",
               rating: 5,
               imageSrc:
-                "http://img.b2bpic.net/free-photo/portrait-dentistry-assistant-looking-camera-standing-stomatology-clinic-caucasian-woman-with-nurse-occupation-working-dental-office-wearing-medical-uniform-teethcare_482257-28172.jpg",
+                "http://img.b2bpic.net/free-photo/portrait-dentistry-assistant-looking-camera-standing-stomatology-clinic-caucasian-woman-with-nurse-occupation-working-dental-office-wearing-medical-uniform-teethcare_482257-28172.jpg?_wi=2",
               imageAlt: "Compassionate female caregiver portrait",
             },
           ]}
@@ -171,7 +171,7 @@ export default function ServicesPage() {
           useInvertedBackground={false}
           mediaAnimation="slide-up"
           mediaPosition="right"
-          imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg?_wi=2"
           inputs={[
             {
               name: "fullName",
