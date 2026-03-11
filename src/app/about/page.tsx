@@ -52,7 +52,7 @@ export default function AboutPage() {
           icon={Heart}
           mediaAnimation="slide-up"
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/cute-middle-age-couple-having-date-adventure-park_23-2149016086.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/cute-middle-age-couple-having-date-adventure-park_23-2149016086.jpg?_wi=2"
           imageAlt="healthcare team professional medical staff"
         />
       </div>
