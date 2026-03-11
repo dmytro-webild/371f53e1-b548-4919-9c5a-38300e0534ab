@@ -75,7 +75,7 @@ export default function ServicesPage() {
           tag="Services"
           tagAnimation="slide-up"
           background={{ variant: "canvas-reveal" }}
-          images={[
+          galleryItems={[
             {
               src: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=2",              alt: "Wheelchair accessible van with hydraulic lift",              title: "Wheelchair Transportation",              description: "Fully accessible wheelchair vans"
             },
