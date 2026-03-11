@@ -198,12 +198,10 @@ export default function HomePage() {
                 "Trusted healthcare partner",                "Award-winning service",                "Continuous improvement"],
             },
             {
-              id: "3",              value: "98%",              title: "Customer Satisfaction Rating",              items: [
-                "5-star reviews",                "Compassionate care",                "On-time service"],
+              id: "3",              value: "98%",              title: "Customer Satisfaction Rating",              items: ["5-star reviews", "Compassionate care", "On-time service"],
             },
             {
-              id: "4",              value: "24/7",              title: "Service Availability",              items: [
-                "All-day scheduling",                "Emergency service",                "Regional coverage"],
+              id: "4",              value: "24/7",              title: "Service Availability",              items: ["All-day scheduling", "Emergency service", "Regional coverage"],
             },
           ]}
           title="Our Proven Track Record"
