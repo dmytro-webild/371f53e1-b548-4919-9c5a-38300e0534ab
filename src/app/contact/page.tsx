@@ -52,7 +52,7 @@ export default function ContactPage() {
           useInvertedBackground={false}
           mediaAnimation="slide-up"
           mediaPosition="right"
-          imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/revealing-shot-female-nurse-helping-elderly-woman-recover-her-muscles-after-accident-she-is-lying-hospital-bed-retirement-home_482257-20638.jpg?_wi=3"
           inputs={[
             {
               name: "fullName",
