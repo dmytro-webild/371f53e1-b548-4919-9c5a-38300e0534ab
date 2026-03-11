@@ -180,10 +180,10 @@ export default function HomePage() {
                 { text: "Learn More", href: "#services" }
               ],
               phoneOne: {
-                imageSrc: "http://img.b2bpic.net/free-photo/young-adults-travelling-winter-time_23-2149211192.jpg",                imageAlt: "Long distance medical transport professional"
+                imageSrc: "http://img.b2bpic.net/free-photo/young-adults-travelling-winter-time_23-2149211192.jpg?_wi=1",                imageAlt: "Long distance medical transport professional"
               },
               phoneTwo: {
-                imageSrc: "http://img.b2bpic.net/free-photo/young-adults-travelling-winter-time_23-2149211192.jpg",                imageAlt: "Long distance medical transport professional"
+                imageSrc: "http://img.b2bpic.net/free-photo/young-adults-travelling-winter-time_23-2149211192.jpg?_wi=2",                imageAlt: "Long distance medical transport professional"
               }
             }
           ]}
