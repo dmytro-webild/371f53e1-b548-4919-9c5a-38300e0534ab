@@ -95,8 +95,14 @@ export default function HomePage() {
             { text: "Learn More", href: "#services" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/thoughtful-woman-wheelchair_1098-13324.jpg"
-          imageAlt="Modern wheelchair accessible medical transport van"
+          carouselItems={[
+            { id: "1", imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-woman-wheelchair_1098-13324.jpg", imageAlt: "Modern wheelchair accessible medical transport van" },
+            { id: "2", imageSrc: "http://img.b2bpic.net/free-photo/cute-middle-age-couple-having-date-adventure-park_23-2149016086.jpg?_wi=1", imageAlt: "Professional NEMT transportation team with patients" },
+            { id: "3", imageSrc: "http://img.b2bpic.net/free-photo/full-shot-disabled-man-doing-sport-park_23-2148779032.jpg?_wi=1", imageAlt: "Wheelchair accessible van with hydraulic lift" },
+            { id: "4", imageSrc: "http://img.b2bpic.net/free-photo/african-american-pediatrician-doctor-writing-disease-symptoms-clipboard_482257-27257.jpg?_wi=1", imageAlt: "Dialysis center medical treatment facility" },
+            { id: "5", imageSrc: "http://img.b2bpic.net/free-photo/doctor-patient-sit-waiting-room-one-them-is-wearing-scrubs-other-is-wearing-blue-scrubs_482257-64814.jpg?_wi=1", imageAlt: "Hospital discharge patient leaving medical center" },
+            { id: "6", imageSrc: "http://img.b2bpic.net/free-photo/front-view-elderly-smiling-driver-black-jacket-holding-ticket-crop-female-passenger_7502-10656.jpg", imageAlt: "Compassionate caregiver assisting elderly person" },
+          ]}
         />
       </div>
 
