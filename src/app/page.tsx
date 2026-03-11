@@ -138,7 +138,7 @@ export default function HomePage() {
           description="We provide specialized transportation solutions tailored to your healthcare needs with compassionate, trained staff."
           tag="Services"
           tagAnimation="slide-up"
-          textboxLayout="default"
+          textboxLayout="split"
           useInvertedBackground={false}
         />
       </div>
